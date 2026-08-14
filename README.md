@@ -197,17 +197,11 @@ npm run dev
 | 3 | ✅ Done | Transaction CRUD |
 | 4 | ✅ Done | Dashboard & analytics |
 | 5 | ✅ Done | CSV import & AI categorization |
-| 6 | ✅ Current | AI financial assistant |
+| 6 | ✅ Done | AI financial assistant |
 | 7 | Pending | Budget management |
 | 8 | Pending | AI financial insights |
 | 9 | Pending | Testing, polish, deployment prep |
 
-## Security Notes
-
-- Never commit `.env` files.
-- The Gemini API key must **only** live in the backend — never expose it to the frontend.
-- User identity on the backend is derived from the Supabase JWT — never trust a `user_id` sent from the client.
-- All AI API calls go through FastAPI.
 
 ## License
 
